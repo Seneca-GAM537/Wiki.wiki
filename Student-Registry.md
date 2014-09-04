@@ -5,6 +5,7 @@ Add entries in the following format to your program's section:
 
 ### GAM537 Students
 Anil Santokhi, adsantokhi, adsantokhi
+Justin Wilkin, jswilkin, xwilkinx
 
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
