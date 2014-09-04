@@ -2,4 +2,4 @@
 
 ## Table of contents:
 
-* Find A Team
+* [Find A Team](/Seneca-GAM537/Wiki/wiki/Find-A-Team)
