@@ -8,5 +8,7 @@ Anil Santokhi, adsantokhi, adsantokhi
 
 Justin Wilkin, jswilkin, xwilkinx
 
+Vanessa Wagan, vrwagan1, vrwagan1
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
