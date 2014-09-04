@@ -4,7 +4,7 @@ Add entries in the following format to your program's section:
 * \<Your Name\>, \<MySeneca Id\>, \<Github Id\>
 
 ### GAM537 Students
-Currently empty! First student to add themselves should remove this line.
+Anil Santokhi, adsantokhi, adsantokhi
 
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
