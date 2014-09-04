@@ -7,4 +7,4 @@ Add entries in the following format to your program's section:
 Currently empty! First student to add themselves should remove this line.
 
 ### DPS937 Students
-Currently empty! First student to add themselves should remove this line.
+Ed Arvelaez, ejarvelaez, ejarvelaez
