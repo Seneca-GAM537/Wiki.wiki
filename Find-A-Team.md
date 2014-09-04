@@ -7,4 +7,4 @@ Create entries in the following format:
 Currently empty! The first student to add an entry should replace this line.
 
 ### DPS937 Entries
-Currently empty! The first student to add an entry should replace this line.
+Ed Arvelaez, ejarvelaez, ejarvelaez, Shoot 'em up(Alienswarm style)/Sidescroller runner(JetpackJoyRide style)/3rd person runner(subway surfer style), B+ or higher is good
