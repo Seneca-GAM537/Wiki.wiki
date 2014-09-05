@@ -6,6 +6,8 @@ Create entries in the following format:
 ### GAM537 Entries
 Manh Nguyen, mdnguyen1, ExynosA0, dungeon crawler(metroidvania style), min B+
 
+Jeremy Edgell, jpedgell, Edgell, 3rd Person OTS or sidescroller (tower defense, platformer, hack n slash, shooter), min B
+
 ### DPS937 Entries
 Ed Arvelaez, ejarvelaez, ejarvelaez, Shoot 'em up(Alienswarm style)/Sidescroller runner(JetpackJoyRide style)/3rd person runner(subway surfer style), B+ or higher is good
 Jake Deacon, JDeacon, Jake0Tron, 3rdPerson OTS style game, >B.
