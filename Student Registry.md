@@ -10,5 +10,7 @@ Justin Wilkin, jswilkin, xwilkinx
 
 Vanessa Wagan, vrwagan1, vrwagan1
 
+Raymond Blaga, rrblaga, uw-ray
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
