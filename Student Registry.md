@@ -14,5 +14,7 @@ Raymond Blaga, rrblaga, uw-ray
 
 George Laurence Boyle, glboyle, glboyle
 
+Manh Nguyen, mdnguyen1, ExynosA0
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
