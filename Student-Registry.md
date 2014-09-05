@@ -12,5 +12,7 @@ Vanessa Wagan, vrwagan1, vrwagan1
 
 Raymond Blaga, rrblaga, uw-ray
 
+George Laurence Boyle, glboyle, glboyle
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
