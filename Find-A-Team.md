@@ -4,7 +4,7 @@ Create entries in the following format:
 * \<Your name\>, \<MySeneca id\>, \<GitHub Id\>, \<project type\>, \<target grade\>
 
 ### GAM537 Entries
-Currently empty! The first student to add an entry should replace this line.
+Manh Nguyen, mdnguyen1, ExynosA0, dungeon crawler(metroidvania style), min B+
 
 ### DPS937 Entries
 Ed Arvelaez, ejarvelaez, ejarvelaez, Shoot 'em up(Alienswarm style)/Sidescroller runner(JetpackJoyRide style)/3rd person runner(subway surfer style), B+ or higher is good
