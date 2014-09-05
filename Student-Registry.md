@@ -16,5 +16,7 @@ George Laurence Boyle, glboyle, glboyle
 
 Manh Nguyen, mdnguyen1, ExynosA0
 
+Jeremy Edgell, jpedgell, Edgell
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
