@@ -12,4 +12,4 @@ Alina Shtramwasser, ashtramwasser1, AlinaShtramwasser, dungeon crawler (d&d/poss
 
 ### DPS937 Entries
 Ed Arvelaez, ejarvelaez, ejarvelaez, Shoot 'em up(Alienswarm style)/Sidescroller runner(JetpackJoyRide style)/3rd person runner(subway surfer style), B+ or higher is good
-Jake Deacon, JDeacon, Jake0Tron, 3rdPerson OTS style game, >B.
+Jake Deacon, JDeacon, Jake0Tron, 3rdPerson OTS style game, >B, Alfred Tsang 
