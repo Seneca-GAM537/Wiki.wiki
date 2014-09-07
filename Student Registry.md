@@ -18,6 +18,8 @@ Manh Nguyen, mdnguyen1, ExynosA0
 
 Jeremy Edgell, jpedgell, Edgell
 
+Bruno Pereira, bpereira5, bpereira5
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
