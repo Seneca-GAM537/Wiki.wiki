@@ -22,3 +22,5 @@ Jeremy Edgell, jpedgell, Edgell
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
 Tony Yu, tqyu, tqyu
+
+Jake Deacon, jdeacon, Jake0Tron
