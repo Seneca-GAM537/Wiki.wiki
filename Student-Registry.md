@@ -22,6 +22,8 @@ Bruno Pereira, bpereira5, bpereira5
 
 Nicolas Ramkay, nramkay, Yakmar
 
+Habib Zahoori, hzahoori, hzahoori
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
