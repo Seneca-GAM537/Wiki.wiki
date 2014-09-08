@@ -11,6 +11,8 @@ Jeremy Edgell, jpedgell, Edgell, 3rd Person OTS or sidescroller (tower defense, 
 Alina Shtramwasser, ashtramwasser1, AlinaShtramwasser, dungeon crawler (d&d/possibly rpg), A- min
 
 Alfred Tsang, actsang, AlfredTsang, dungeon crawler, B min 
+
+Habib Zahoori, hzahoori, hzahoori, dungeon crawler, min B+
 ### DPS937 Entries
 Ed Arvelaez, ejarvelaez, ejarvelaez, Shoot 'em up(Alienswarm style)/Sidescroller runner(JetpackJoyRide style)/3rd person runner(subway surfer style), B+ or higher is good
 Jake Deacon, JDeacon, Jake0Tron, 3rdPerson OTS style game, >B
