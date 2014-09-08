@@ -20,6 +20,8 @@ Jeremy Edgell, jpedgell, Edgell
 
 Bruno Pereira, bpereira5, bpereira5
 
+Nicolas Ramkay, nramkay, Yakmar
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
