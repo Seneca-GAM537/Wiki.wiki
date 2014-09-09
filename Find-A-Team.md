@@ -13,6 +13,8 @@ Alina Shtramwasser, ashtramwasser1, AlinaShtramwasser, dungeon crawler (d&d/poss
 Alfred Tsang, actsang, actsang, dungeon crawler, B min 
 
 Habib Zahoori, hzahoori, hzahoori, dungeon crawler, min B+
+
+Sanghyun Lee, slee201, SHLee84, any, min B+
 ### DPS937 Entries
 Ed Arvelaez, ejarvelaez, ejarvelaez, Shoot 'em up(Alienswarm style)/Sidescroller runner(JetpackJoyRide style)/3rd person runner(subway surfer style), B+ or higher is good
 
