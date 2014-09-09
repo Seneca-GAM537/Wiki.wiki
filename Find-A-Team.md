@@ -10,7 +10,7 @@ Jeremy Edgell, jpedgell, Edgell, 3rd Person OTS or sidescroller (tower defense, 
 
 Alina Shtramwasser, ashtramwasser1, AlinaShtramwasser, dungeon crawler (d&d/possibly rpg), A- min
 
-Alfred Tsang, actsang, AlfredTsang, dungeon crawler, B min 
+Alfred Tsang, actsang, actsang, dungeon crawler, B min 
 
 Habib Zahoori, hzahoori, hzahoori, dungeon crawler, min B+
 ### DPS937 Entries
