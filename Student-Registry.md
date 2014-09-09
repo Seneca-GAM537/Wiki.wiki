@@ -8,6 +8,8 @@ Anil Santokhi, adsantokhi, adsantokhi
 
 Justin Wilkin, jswilkin, xwilkinx
 
+Davson Wandja, dwandja, dwandja
+
 Vanessa Wagan, vrwagan1, vrwagan1
 
 Raymond Blaga, rrblaga, uw-ray
