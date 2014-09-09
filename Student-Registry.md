@@ -26,6 +26,8 @@ Habib Zahoori, hzahoori, hzahoori
 
 Mohamed Gamal Eldin, mgamaleldin, zonly1
 
+Alfred Tsang, actsang, actsang
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
