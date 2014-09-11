@@ -40,3 +40,5 @@ Tony Yu, tqyu, tqyu
 Jake Deacon, jdeacon, Jake0Tron
 
 Elsi Nushaj, enushaj, elnushaj
+
+Lucas Passarella, lgpassarella, lucaspassarella
