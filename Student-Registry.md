@@ -32,6 +32,8 @@ Alfred Tsang, actsang, actsang
 
 Joseph Visconti, jvisconti2, joseph-visconti
 
+Ruslan Yurash, ryurash, ruslanjur
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
