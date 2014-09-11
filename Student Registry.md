@@ -34,6 +34,8 @@ Joseph Visconti, jvisconti2, joseph-visconti
 
 Ruslan Yurash, ryurash, ruslanjur
 
+Sanghyun Lee, slee201, SHLee84
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
