@@ -12,4 +12,7 @@ Team Z: Puzzle Game
 
 ### Register Your Team below:
 
-
+SkyNet: Action-Adventure
+* Michael Wang, CPA, MichaelMWang
+* Bruno Pereira, CPA, bpereira5 
+* Sanghyun Lee, CPA, TBD
