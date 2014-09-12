@@ -15,4 +15,4 @@ Team Z: Puzzle Game
 SkyNet: Action-Adventure
 * Michael Wang, CPA, MichaelMWang
 * Bruno Pereira, CPA, bpereira5 
-* Sanghyun Lee, CPA, TBD
+* Sanghyun Lee, CPA, SHLee84
