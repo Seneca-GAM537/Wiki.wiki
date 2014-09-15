@@ -6,6 +6,8 @@ Add entries in the following format to your program's section:
 ### GAM537 Students
 Anil Santokhi, adsantokhi, adsantokhi
 
+Danylo Medinski, ddmedinski, medinski94
+
 Justin Wilkin, jswilkin, xwilkinx
 
 Davson Wandja, dwandja, dwandja
