@@ -30,8 +30,8 @@ REJ: 3rd person over-the-shoulder type adventure game
 * Ed Arvelaez, BSD, ejarvalaez
 
 TBD: 2.5 Side-Scroller
-* Manh Nguyen, CPA, mdnguyen1
-* Jan Ona, CPA, jrona
+* Manh Nguyen, CPA, ExynosA0
+* Jan Ona, CPA, ParadoxMeltdown
 * Habib Zahoori CPA, hzahoori
 * Anil Santokhi, CPA, adsantokhi
 
