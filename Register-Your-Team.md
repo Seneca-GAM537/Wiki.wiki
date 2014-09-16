@@ -38,6 +38,8 @@ TBD: 2.5 Side-Scroller
 No team name yet, unknown game genre
 * Davson Wandja, CPA, 
 * Raymond Blaga, CPA, uw-ray
+* Alina Shtramwasser, CPA
+* Kieran Sedgwick, CPA
 
 BBB: Side-Scrolling Endless Runner
 * Lucas Passarella, BSD, lucaspassarella
