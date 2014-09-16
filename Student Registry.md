@@ -38,6 +38,8 @@ Ruslan Yurash, ryurash, ruslanjur
 
 Sanghyun Lee, slee201, SHLee84
 
+Christopher Markieta, cmarkieta, Markieta
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
