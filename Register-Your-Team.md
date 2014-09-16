@@ -49,6 +49,6 @@ BBB: Side-Scrolling Endless Runner
 * Joey Visconti, CPA, joseph-visconti
 
 FL4T: 3rd Person Shooter
-* Ali Shoja, BSD
+* Ali Shoja, BSD, alishoja
 * Barath Kumar, BSD
 * Tony Yu, BSD
