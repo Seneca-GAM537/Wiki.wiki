@@ -34,3 +34,9 @@ TBD: 2.5 Side-Scroller
 * Jan Ona, CPA, jrona
 * Habib Zahoori CPA, hzahoori
 * Anil Santokhi, CPA, adsantokhi
+
+BBB: Side-Scrolling Endless Runner
+* Lucas Passarella, BSD, lucaspassarella
+* Elsi Nushaj, BSD, elnushaj
+* Liam Martin, CPA , lcmartin2
+* Joey Visconti, CPA, joseph-visconti
