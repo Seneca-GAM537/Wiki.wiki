@@ -40,6 +40,8 @@ Sanghyun Lee, slee201, SHLee84
 
 Christopher Markieta, cmarkieta, Markieta
 
+Michael Wang, mmwang2, MichaelMWang
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
