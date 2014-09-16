@@ -54,6 +54,6 @@ FL4T: 3rd Person Shooter
 
 Team BCNT: Tower Defence (Top down)
 * Balint Czunyi, CPA, bczunyi
-*Christopher Markieta, CPA, markieta
-*Thomas Zhun Xue, CPA, thomasxxx
-*Nick Ramkay, CPA, <TBD>
+* Christopher Markieta, CPA, markieta
+* Thomas Zhun Xue, CPA, thomasxxx
+* Nick Ramkay, CPA, <TBD>
