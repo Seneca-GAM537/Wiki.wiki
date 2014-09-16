@@ -42,6 +42,8 @@ Christopher Markieta, cmarkieta, Markieta
 
 Michael Wang, mmwang2, MichaelMWang
 
+Jan Ona, jrona, ParadoxMeltdown
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
