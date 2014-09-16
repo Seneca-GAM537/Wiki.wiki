@@ -51,6 +51,7 @@ FL4T: 3rd Person Shooter
 * Ali Shoja, BSD, alishoja
 * Barath Kumar, BSD, bkumar3
 * Tony Yu, BSD, tqyu
+* Leonid Krizhanovskiy, CPA, lkrizhanovskiy1
 
 Team BCNT: Tower Defence (Top down)
 * Balint Czunyi, CPA, bczunyi
