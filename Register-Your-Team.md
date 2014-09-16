@@ -50,7 +50,7 @@ BBB: Side-Scrolling Endless Runner
 FL4T: 3rd Person Shooter
 * Ali Shoja, BSD, alishoja
 * Barath Kumar, BSD, bkumar3
-* Tony Yu, BSD
+* Tony Yu, BSD, tqyu
 
 Team BCNT: Tower Defence (Top down)
 * Balint Czunyi, CPA, bczunyi
