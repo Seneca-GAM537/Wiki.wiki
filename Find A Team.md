@@ -6,14 +6,6 @@ Create entries in the following format:
 ### GAM537 Entries
 Manh Nguyen, mdnguyen1, ExynosA0, dungeon crawler(metroidvania style), min B+
 
-Jeremy Edgell, jpedgell, Edgell, 3rd Person OTS or sidescroller (tower defense, platformer, hack n slash, shooter), min B
-
 Alina Shtramwasser, ashtramwasser1, AlinaShtramwasser, dungeon crawler (d&d/possibly rpg), A- min
-
-Alfred Tsang, actsang, actsang, dungeon crawler, B min 
-
-Vanessa Wagan, vrwagan1, vrwagan1, any, min B
-
-Ruslan Yurash, ryurash, ruslanjur, any, min A
 
 ### DPS937 Entries
