@@ -36,9 +36,7 @@ TBD: 2.5 Side-Scroller
 * Anil Santokhi, CPA, adsantokhi
 
 No team name yet, unknown game genre
-* Alina Shtramwasser, CPA, 
 * Davson Wandja, CPA, 
-* Kieran Sedgwick, CPA, 
 * Raymond Blaga, CPA, uw-ray
 
 BBB: Side-Scrolling Endless Runner
