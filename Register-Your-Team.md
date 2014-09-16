@@ -65,3 +65,4 @@ No team name yet: unknown game genre
 * Vanessa Wagan, CPD, vrwagan1
 * Jeremy Edgell, CPA, Edgell
 * Ruslan Yurash, CPA, ruslanjur
+* Alfred Tsang, CPA, actsang
