@@ -12,7 +12,5 @@ Alina Shtramwasser, ashtramwasser1, AlinaShtramwasser, dungeon crawler (d&d/poss
 
 Alfred Tsang, actsang, actsang, dungeon crawler, B min 
 
-Habib Zahoori, hzahoori, hzahoori, dungeon crawler, min B+
-
 Vanessa Wagan, vrwagan1, vrwagan1, any, min B
 ### DPS937 Entries
