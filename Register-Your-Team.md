@@ -22,3 +22,8 @@ JDL: 3rd-Person Survival Shooter
 * Dan Medinski, CPA, medinski94
 * Laurence Boyle, CPA, glboyle
 * Mohamed Gamal Eldin, CPA, zonly1
+
+REJ: 3rd person over-the-shoulder type adventure game
+*Jake Deacon, BSD, Jake0Tron
+*Rene Anderson, BSD, ???????
+*Ed Arvelaez, BSD, ejarvalaez
