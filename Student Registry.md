@@ -44,6 +44,8 @@ Michael Wang, mmwang2, MichaelMWang
 
 Jan Ona, jrona, ParadoxMeltdown
 
+Balint Czunyi, bczunyi, bczunyi
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
@@ -54,5 +56,3 @@ Jake Deacon, jdeacon, Jake0Tron
 Elsi Nushaj, enushaj, elnushaj
 
 Lucas Passarella, lgpassarella, lucaspassarella
-
-Balint Czunyi, bczunyi, bczunyi
