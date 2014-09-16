@@ -58,3 +58,8 @@ Team BCNT: Tower Defence (Top down)
 * Christopher Markieta, CPA, markieta
 * Thomas Zhun Xue, CPA, thomasxxx
 * Nick Ramkay, CPA, <TBD>
+
+No team name yet: unknown game genre
+* yuzhi xing,CPA, reinadaisuki
+* Vanessa Wagan, CPD, vrwagan1
+* Jeremy Edgell, CPA, Edgell
