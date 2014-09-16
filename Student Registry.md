@@ -46,6 +46,8 @@ Jan Ona, jrona, ParadoxMeltdown
 
 Balint Czunyi, bczunyi, bczunyi
 
+Kirill Lepetinskiy, klepetinskiy, Protoster
+
 yuzhi ,xing , yxing5,  reinadaisuki
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
