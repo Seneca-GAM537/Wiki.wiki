@@ -28,3 +28,9 @@ REJ: 3rd person over-the-shoulder type adventure game
 * Jake Deacon, BSD, Jake0Tron
 * Rene Anderson, BSD, ???????
 * Ed Arvelaez, BSD, ejarvalaez
+
+TBD: 2.5 Side-Scroller
+* Manh Nguyen, CPA, mdnguyen1
+* Jan Ona, CPA, jrona
+* Habib Zahoori CPA, hzahoori
+* Anil Santokhi, CPA, adsantokhi
