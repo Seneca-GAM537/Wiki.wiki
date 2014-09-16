@@ -17,7 +17,7 @@ SkyNet: Action-Adventure
 * Bruno Pereira, CPA, bpereira5 
 * Sanghyun Lee, CPA, SHLee84
 
-JGL: 3rd-Person Survival Shooter
+JDL: 3rd-Person Survival Shooter
 * Justin Wilkin, CPA, xwilkinx
 * Dan Medinski, CPA, medinski94
 * Laurence Boyle, CPA, glboyle
