@@ -35,8 +35,9 @@ TBD: 2.5 Side-Scroller
 * Habib Zahoori CPA, hzahoori
 * Anil Santokhi, CPA, adsantokhi
 
-BBB: Side-Scrolling Endless Runner
-* Lucas Passarella, BSD, lucaspassarella
-* Elsi Nushaj, BSD, elnushaj
-* Liam Martin, CPA , lcmartin2
-* Joey Visconti, CPA, joseph-visconti
+
+No team name yet, unknown game genre
+* Alina Shtramwasser, CPA, 
+* Davson Wandja, CPA, 
+* Kierran Sedgewick, CPA, 
+* Raymond Blaga, CPA, uw-ray
