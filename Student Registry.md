@@ -50,7 +50,7 @@ Kirill Lepetinskiy, klepetinskiy, Protoster
 
 yuzhi ,xing , yxing5,  reinadaisuki
 
-Raymond Blaga, rrblaga, uw-ra7
+Raymond Blaga, rrblaga, uw-ray
 
 Liam Martin, lcmartin2, LMart
 
