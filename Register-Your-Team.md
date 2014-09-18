@@ -44,7 +44,7 @@ Team5, unknown game genre
 BBB: Side-Scrolling Endless Runner
 * Lucas Passarella, BSD, lucaspassarella
 * Elsi Nushaj, BSD, elnushaj
-* Liam Martin, CPA , lcmartin2
+* Liam Martin, CPA , LMart
 * Joey Visconti, CPA, joseph-visconti
 
 FL4T: 3rd Person Shooter
