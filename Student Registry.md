@@ -54,6 +54,8 @@ Raymond Blaga, rrblaga, uw-ray
 
 Liam Martin, lcmartin2, LMart
 
+Kieran Sedgwick, ksedgwick, sedge
+
 ### DPS937 Students
 Ed Arvelaez, ejarvelaez, ejarvelaez
 
@@ -68,5 +70,3 @@ Lucas Passarella, lgpassarella, lucaspassarella
 Rene Anderson, rlanderson, Greenfig
 
 Barath Kumar, bkumar3, bkumar3
-
-Kieran Sedgwick, ksedgwick, sedge
