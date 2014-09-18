@@ -26,7 +26,7 @@ JDLM: 3rd-Person Survival Shooter
 
 KREJ: 3rd person over-the-shoulder type adventure game
 * Jake Deacon, BSD, Jake0Tron
-* Rene Anderson, BSD, ???????
+* Rene Anderson, BSD, Greenfig
 * Ed Arvelaez, BSD, ejarvalaez     <----githubid does not exist, please correct
 * Kirill Lepetinskiy, CPA,  Protoster
 
