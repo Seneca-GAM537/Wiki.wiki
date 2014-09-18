@@ -18,7 +18,7 @@ SkyNet: Action-Adventure
 * Sanghyun Lee, CPA, SHLee84
 * Kanghoon Park, CPA, kpark27
 
-JDL: 3rd-Person Survival Shooter
+JDLM: 3rd-Person Survival Shooter
 * Justin Wilkin, CPA, xwilkinx
 * Dan Medinski, CPA, medinski94
 * Laurence Boyle, CPA, glboyle
@@ -30,13 +30,13 @@ KREJ: 3rd person over-the-shoulder type adventure game
 * Ed Arvelaez, BSD, ejarvalaez
 * Kirill Lepetinskiy, CPA,  Protoster
 
-TBD: 2.5 Side-Scroller
+Team4: 2.5 Side-Scroller
 * Manh Nguyen, CPA, ExynosA0
 * Jan Ona, CPA, ParadoxMeltdown
 * Habib Zahoori CPA, hzahoori
 * Anil Santokhi, CPA, adsantokhi
 
-No team name yet, unknown game genre
+Team5, unknown game genre
 * Davson Wandja, CPA, 
 * Raymond Blaga, CPA, uw-ray
 * Alina Shtramwasser, CPA
@@ -60,7 +60,7 @@ Team BCNT: Tower Defence (Top down)
 * Thomas Zhun Xue, CPA, thomasxxx
 * Nick Ramkay, CPA, <TBD>
 
-No team name yet: Tower Defence
+Team9: Tower Defence
 * yuzhi xing,CPA, reinadaisuki
 * Vanessa Wagan, CPD, vrwagan1
 * Jeremy Edgell, CPA, Edgell
