@@ -58,6 +58,7 @@ Team BCNT: Tower Defence (Top down)
 * Christopher Markieta, CPA, markieta
 * Thomas Zhun Xue, CPA, thomesxxx <----FIXED IT!
 * Nick Ramkay, CPA, Yakmar
+* Emmanuel Ho Fidelino, CPA, EmmanF
 
 Team9: Tower Defence
 * yuzhi xing,CPA, reinadaisuki
