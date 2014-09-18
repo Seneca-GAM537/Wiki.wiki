@@ -57,7 +57,7 @@ Team BCNT: Tower Defence (Top down)
 * Balint Czunyi, CPA, bczunyi
 * Christopher Markieta, CPA, markieta
 * Thomas Zhun Xue, CPA, thomasxxx  <----githubid does not exist, please correct
-* Nick Ramkay, CPA, <TBD> 
+* Nick Ramkay, CPA, Yakmar
 
 Team9: Tower Defence
 * yuzhi xing,CPA, reinadaisuki
