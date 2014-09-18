@@ -36,10 +36,10 @@ Team4: 2.5 Side-Scroller
 * Anil Santokhi, CPA, adsantokhi
 
 Team5, unknown game genre
-* Davson Wandja, CPA, 
+* Davson Wandja, CPA, dwandja
 * Raymond Blaga, CPA, uw-ray
-* Alina Shtramwasser, CPA
-* Kieran Sedgwick, CPA
+* Alina Shtramwasser, CPA, 
+* Kieran Sedgwick, CPA, sedge
 
 BBB: Side-Scrolling Endless Runner
 * Lucas Passarella, BSD, lucaspassarella
