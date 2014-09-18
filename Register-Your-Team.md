@@ -16,7 +16,6 @@ SkyNet: Action-Adventure
 * Michael Wang, CPA, MichaelMWang
 * Bruno Pereira, CPA, bpereira5 
 * Sanghyun Lee, CPA, SHLee84
-* Kanghoon Park, CPA, kpark27
 
 JDLM: 3rd-Person Survival Shooter
 * Justin Wilkin, CPA, xwilkinx
