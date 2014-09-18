@@ -36,10 +36,10 @@ Team4: 2.5 Side-Scroller
 * Habib Zahoori CPA, hzahoori
 * Anil Santokhi, CPA, adsantokhi
 
-Team5, unknown game genre
+DARK Intent, Side-scroller
 * Davson Wandja, CPA, dwandja
-* Raymond Blaga, CPA, uw-ray
 * Alina Shtramwasser, CPA, AlinaShtramwasser
+* Raymond Blaga, CPA, uw-ray
 * Kieran Sedgwick, CPA, sedge
 
 BBB: Side-Scrolling Endless Runner
