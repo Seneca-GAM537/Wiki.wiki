@@ -16,6 +16,7 @@ SkyNet: Action-Adventure
 * Michael Wang, CPA, MichaelMWang
 * Bruno Pereira, CPA, bpereira5 
 * Sanghyun Lee, CPA, SHLee84
+* Emmanuel Ho Fidelino, CPA, EmmanF
 
 JDLM: 3rd-Person Survival Shooter
 * Justin Wilkin, CPA, xwilkinx
@@ -58,7 +59,6 @@ Team BCNT: Tower Defence (Top down)
 * Christopher Markieta, CPA, markieta
 * Thomas Zhun Xue, CPA, thomesxxx <----FIXED IT!
 * Nick Ramkay, CPA, Yakmar
-* Emmanuel Ho Fidelino, CPA, EmmanF
 
 Team9: Tower Defence
 * yuzhi xing,CPA, reinadaisuki
