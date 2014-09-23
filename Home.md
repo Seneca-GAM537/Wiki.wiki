@@ -8,3 +8,7 @@ If this is your first time visiting this wiki and you are a student currently in
 * [[Student Registry]], list of all students in course
 * [[Find A Team]], if looking for a team, use this page and check back often!
 * [[Register Your Team]], if you have a team, please use this to tell us who is in it
+
+###Resources
+
+* [[proposal from f2013],https://github.com/cathyatseneca/gam537-dps937.w14/wiki/Sinister-Rally-Racing] 
