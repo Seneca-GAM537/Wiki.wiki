@@ -11,4 +11,4 @@ If this is your first time visiting this wiki and you are a student currently in
 
 ###Resources
 
-* [[proposal from f2013],https://github.com/cathyatseneca/gam537-dps937.w14/wiki/Sinister-Rally-Racing] 
+* [https://github.com/cathyatseneca/gam537-dps937.w14/wiki/Sinister-Rally-Racing proposal from f2013]
