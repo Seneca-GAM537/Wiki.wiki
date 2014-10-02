@@ -5,7 +5,7 @@
 * bbb
 
 ## Friday 12:00 - 3:00
-* 12:00 to 12:30
+* 12:00 to 12:30 TEAM KREJ/JERK
 * 12:30 to 1:00pm
 * 1:00pm to 1:30
 * 1:30 to 2:00
