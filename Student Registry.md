@@ -4,6 +4,8 @@ Add entries in the following format to your program's section:
 * \<Your Name\>, \<MySeneca Id\>, \<Github Id\>
 
 ### GAM537 Students
+Alina Shtramwasser, ashtramwasser1, AlinaShtramwasser
+
 Anil Santokhi, adsantokhi, adsantokhi
 
 Danylo Medinski, ddmedinski, medinski94
