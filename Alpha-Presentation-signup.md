@@ -2,7 +2,7 @@
  Team JERK
 
  Dark Intent
-### Thursday - 5 slots max
+### Thursday - (FULL)
 JDLM
 
 TeamBCNT  
