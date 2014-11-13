@@ -2,5 +2,6 @@
 * put your team name in here
 
 ### Thursday - 5 slots max
+JDLM
 TeamBCNT  
 SkyNet
