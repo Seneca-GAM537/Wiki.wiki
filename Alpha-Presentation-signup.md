@@ -3,5 +3,7 @@
 
 ### Thursday - 5 slots max
 JDLM
+
 TeamBCNT  
+
 SkyNet
