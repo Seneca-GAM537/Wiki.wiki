@@ -9,7 +9,7 @@
 ## Thursday, week 13
 * Team SkyNet
 * slot 2
-* slot 3
+* Team4
 * TeamBBB
 * Team9
 * Team JDLM
