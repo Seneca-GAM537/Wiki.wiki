@@ -1,10 +1,10 @@
 ## Tuesday, week 13 
 * TeamBCNT
-* slot 2
+* TeamDarkIntent (5)
 * slot 3
 * slot 4
 * slot 5
-* TeamDarkIntent (5)
+* slot 6
 
 ## Thursday, week 13
 * Team SkyNet
