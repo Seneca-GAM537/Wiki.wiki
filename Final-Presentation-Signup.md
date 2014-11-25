@@ -1,5 +1,5 @@
 ## Tuesday, week 13 
-* slot 1
+* TeamBCNT
 * slot 2
 * slot 3
 * slot 4
