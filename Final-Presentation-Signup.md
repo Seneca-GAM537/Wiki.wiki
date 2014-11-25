@@ -4,7 +4,7 @@
 * slot 3
 * slot 4
 * slot 5
-* slot 6
+* TeamDarkIntent (5)
 
 ## Thursday, week 13
 * Team SkyNet
