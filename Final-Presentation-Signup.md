@@ -1,7 +1,7 @@
 ## Tuesday, week 13 
 * TeamBCNT
 * Team DarkIntent (5)
-* slot 3
+* Team JERK
 * slot 4
 * slot 5
 * slot 6
