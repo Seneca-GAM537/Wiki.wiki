@@ -8,6 +8,6 @@ Welcome to the getting started page! To get started using this wiki, please comp
     * Add yourself to the roster of students looking for a group either under the GAM537 or the DPS937 links
 
 
-===Sample proposals ===
+## Sample proposals
 
 [[https://github.com/cathyatseneca/gam537-dps937.w14/wiki/Sinister-Rally-Racing]]
