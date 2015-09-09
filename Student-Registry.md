@@ -32,3 +32,4 @@ Add entries in the following format to your program's section:
 | Taylor Cousins | tjcousins | tjcousins |
 | Tarun Cherian | tcherian | emmsee |
 | Haoyu Yang | hyang77 | feihaozi77 |
+| Hung Chu | hchu12 | redben515 |
