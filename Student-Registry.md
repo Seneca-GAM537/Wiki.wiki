@@ -28,3 +28,4 @@ Add entries in the following format to your program's section:
 | Matthew Tait | mrtait1 | mrtait1 |
 | Taylor Cousins | tjcousins | tjcousins |
 | Tarun Cherian | tcherian | emmsee |
+| Haoyu Yang | hyang77 | feihaozi77 |
