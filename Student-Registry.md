@@ -22,6 +22,7 @@ Add entries in the following format to your program's section:
 | Andy Cooc | acooc | acooc |
 | Jaemin Yeo | jyeo | jaemyeo |
 | Matthew Grosvenor| mgrosvenor | GrosvCorp3000 |
+| Eric Da Costa | ejdacosta | Horfenico |
 
 ### DPS937 Students
 |  Name | MySeneca Id | github ID | 
