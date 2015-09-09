@@ -6,8 +6,8 @@ Add entries in the following format to your program's section:
 ### GAM537 Students
 |  Name | MySeneca Id | github ID | 
 |---| --- | ---|
-| Kwun Hei Andy Ho | akho5 | kh-andy |
 | Catherine Leung | catherine.leung | cathyatseneca |
+| Kwun Hei Andy Ho | akho5 | kh-andy |
 | Maxim Khlobystov | mkhlobystov1 | gthacoder |
 | Oleksandr Zhurbenko | ozhurbenko | OZhurbenko |
 | David Wesley Au | dwau | dwatiger |
