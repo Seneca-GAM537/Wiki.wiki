@@ -8,11 +8,10 @@ Add entries in the following format to your program's section:
 |---| --- | ---|
 | Catherine Leung | catherine.leung | cathyatseneca |
 | Maxim Khlobystov | mkhlobystov1 | gthacoder |
-| Oleksandr Zhurbenko | ozhurbenko | OZhurbenko |
-| David Wesley Au | dwau | dwatiger |
+| David Wesley Au | dwau | dwatiger
 | Kevin Paiva | kmpaiva | Kpaiva |
-| Jacob Crystal | jcrystal | Essnce |
-| Oleksandr Zhurbenko | ozhurbenko | OZhurbenko 
+| Jacob Crystal | jcrystal | Essnce
+| Oleksandr Zhurbenko | ozhurbenko | OZhurbenko |
 | Herman Hum | hhhum | hhhum |
 | Kwun Hei Andy Ho | akho5 | kh-andy |
 | Jaemin Yeo | jyeo | jaemyeo |
@@ -25,3 +24,4 @@ Add entries in the following format to your program's section:
 | Shahan Saeed | ssaeed11 | shahansaeed |
 | Marie Karimizadeh | mekarimizadeh | mariekarimizadeh |
 | Shayan Vaghei | svaghei | shayanvaghei |
+| Matthew Tait | mrtait1 | mrtait1 |
