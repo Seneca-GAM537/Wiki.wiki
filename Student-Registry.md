@@ -27,3 +27,4 @@ Add entries in the following format to your program's section:
 | Shayan Vaghei | svaghei | shayanvaghei |
 | Matthew Tait | mrtait1 | mrtait1 |
 | Taylor Cousins | tjcousins | tjcousins |
+| Tarun Cherian | tcherian | emmsee |
