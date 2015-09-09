@@ -10,3 +10,7 @@ Add entries in the following format to your program's section:
 
 
 ### DPS937 Students
+|  Name | MySeneca Id | github ID | 
+|---| --- | ---|
+| Catherine Leung | catherine.leung | cathyatseneca |
+
