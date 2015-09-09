@@ -25,3 +25,4 @@ Add entries in the following format to your program's section:
 | Marie Karimizadeh | mekarimizadeh | mariekarimizadeh |
 | Shayan Vaghei | svaghei | shayanvaghei |
 | Matthew Tait | mrtait1 | mrtait1 |
+| Taylor Cousins | tjcousins | tjcousins |
