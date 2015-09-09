@@ -9,7 +9,7 @@ Add entries in the following format to your program's section:
 | Catherine Leung | catherine.leung | cathyatseneca |
 | David Wesley Au | dwau | dwatiger
 | Kevin Paiva | kmpaiva | Kpaiva |
-
+| Oleksandr Zhurbenko | ozhurbenko | OZhurbenko |
 
 ### DPS937 Students
 |  Name | MySeneca Id | github ID | 
