@@ -4,8 +4,6 @@ Create entries in the following format:
 * \<Your name\>, \<MySeneca id\>, \<GitHub Id\>, \<project type\>, \<target grade\>
 
 ### GAM537 Entries
-Manh Nguyen, mdnguyen1, ExynosA0, dungeon crawler(metroidvania style), min B+
 
-Alina Shtramwasser, ashtramwasser1, AlinaShtramwasser, dungeon crawler (d&d/possibly rpg), A- min
 
 ### DPS937 Entries
