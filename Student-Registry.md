@@ -11,6 +11,7 @@ Add entries in the following format to your program's section:
 | Kevin Paiva | kmpaiva | Kpaiva |
 | Jacob Crystal | jcrystal | Essnce
 | Oleksandr Zhurbenko | ozhurbenko | OZhurbenko |
+| Herman Hum | hhhum | hhhum |
 
 ### DPS937 Students
 |  Name | MySeneca Id | github ID | 
