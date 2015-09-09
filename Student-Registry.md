@@ -16,4 +16,4 @@ Add entries in the following format to your program's section:
 |---| --- | ---|
 | Catherine Leung | catherine.leung | cathyatseneca |
 | Shahan Saeed | ssaeed11 | shahansaeed |
-
+| Marie Karimizadeh | mekarimizadeh | mariekarimizadeh |
