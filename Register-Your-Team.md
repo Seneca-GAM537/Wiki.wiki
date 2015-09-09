@@ -12,3 +12,8 @@ Team Z: Puzzle Game
 
 ### Register Your Team below:
 
+Team Watermelon: - Platformer
+* Kevin Paiva, CPA, Kpaiva
+* Kwun Hei Andy Ho, CPA, kh-andy
+* Jacob Crystal, CPA, Essnce
+* David Wesley Au, CPA, dwatiger
