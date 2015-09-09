@@ -13,4 +13,5 @@ Add entries in the following format to your program's section:
 |  Name | MySeneca Id | github ID | 
 |---| --- | ---|
 | Catherine Leung | catherine.leung | cathyatseneca |
+| Shahan Saeed | ssaeed11 | shahansaeed |
 
