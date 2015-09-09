@@ -7,6 +7,7 @@ Add entries in the following format to your program's section:
 |  Name | MySeneca Id | github ID | 
 |---| --- | ---|
 | Catherine Leung | catherine.leung | cathyatseneca |
+| Maxim Khlobystov | mkhlobystov1 | gthacoder |
 | David Wesley Au | dwau | dwatiger
 | Kevin Paiva | kmpaiva | Kpaiva |
 | Jacob Crystal | jcrystal | Essnce
