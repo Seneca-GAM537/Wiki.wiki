@@ -19,6 +19,7 @@ Add entries in the following format to your program's section:
 | Thana Annis | tannis | Bwaffles72 |
 | ErQuan Bi | ebi | brrq |
 | Kelan Bo Li | bli64 | Nelain |
+| Gaurav Patel | gkpatel2 | rav005 |
 
 ### DPS937 Students
 |  Name | MySeneca Id | github ID | 
