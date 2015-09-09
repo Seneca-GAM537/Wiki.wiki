@@ -6,6 +6,7 @@ Add entries in the following format to your program's section:
 ### GAM537 Students
 |  Name | MySeneca Id | github ID | 
 |---| --- | ---|
+| Kwun Hei Andy Ho | akho5 | kh-andy |
 | Catherine Leung | catherine.leung | cathyatseneca |
 | Maxim Khlobystov | mkhlobystov1 | gthacoder |
 | Oleksandr Zhurbenko | ozhurbenko | OZhurbenko |
@@ -13,7 +14,6 @@ Add entries in the following format to your program's section:
 | Kevin Paiva | kmpaiva | Kpaiva |
 | Jacob Crystal | jcrystal | Essnce |
 | Herman Hum | hhhum | hhhum |
-| Kwun Hei Andy Ho | akho5 | kh-andy |
 | Jaemin Yeo | jyeo | jaemyeo |
 | Nitish Bajaj | nsbajaj | nsbajaj |
 | Thana Annis | tannis | Bwaffles72 |
