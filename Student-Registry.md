@@ -8,10 +8,11 @@ Add entries in the following format to your program's section:
 |---| --- | ---|
 | Catherine Leung | catherine.leung | cathyatseneca |
 | Maxim Khlobystov | mkhlobystov1 | gthacoder |
-| David Wesley Au | dwau | dwatiger
-| Kevin Paiva | kmpaiva | Kpaiva |
-| Jacob Crystal | jcrystal | Essnce
 | Oleksandr Zhurbenko | ozhurbenko | OZhurbenko |
+| David Wesley Au | dwau | dwatiger |
+| Kevin Paiva | kmpaiva | Kpaiva |
+| Jacob Crystal | jcrystal | Essnce |
+| Oleksandr Zhurbenko | ozhurbenko | OZhurbenko 
 | Herman Hum | hhhum | hhhum |
 | Kwun Hei Andy Ho | akho5 | kh-andy |
 | Jaemin Yeo | jyeo | jaemyeo |
