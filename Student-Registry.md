@@ -14,6 +14,7 @@ Add entries in the following format to your program's section:
 | Oleksandr Zhurbenko | ozhurbenko | OZhurbenko |
 | Herman Hum | hhhum | hhhum |
 | Kwun Hei Andy Ho | akho5 | kh-andy |
+| Thana Annis | tannis | Bwaffles72 |
 
 ### DPS937 Students
 |  Name | MySeneca Id | github ID | 
