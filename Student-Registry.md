@@ -1,0 +1,12 @@
+Please add yourself to the roster of students currently taking the course. **This is mandatory.**
+
+Add entries in the following format to your program's section:
+* \<Your Name\>, \<MySeneca Id\>, \<Github Id\>
+
+### GAM537 Students
+|  Name | Seneca userID | github ID | 
+|---| --- | ---|
+| Catherine Leung | catherine.leung | cathyatseneca |
+
+
+### DPS937 Students
