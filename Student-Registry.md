@@ -17,6 +17,7 @@ Add entries in the following format to your program's section:
 | Jaemin Yeo | jyeo | jaemyeo |
 | Nitish Bajaj | nsbajaj | nsbajaj |
 | Thana Annis | tannis | Bwaffles72 |
+| ErQuan Bi | ebi | brrq |
 
 ### DPS937 Students
 |  Name | MySeneca Id | github ID | 
