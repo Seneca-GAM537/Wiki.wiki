@@ -14,7 +14,6 @@ Add entries in the following format to your program's section:
 | Kevin Paiva | kmpaiva | Kpaiva |
 | Jacob Crystal | jcrystal | Essnce |
 | Herman Hum | hhhum | hhhum |
-| Jaemin Yeo | jyeo | jaemyeo |
 | Nitish Bajaj | nsbajaj | nsbajaj |
 | Thana Annis | tannis | Bwaffles72 |
 | ErQuan Bi | ebi | brrq |
