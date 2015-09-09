@@ -4,7 +4,7 @@ Add entries in the following format to your program's section:
 * \<Your Name\>, \<MySeneca Id\>, \<Github Id\>
 
 ### GAM537 Students
-|  Name | Seneca userID | github ID | 
+|  Name | MySeneca Id | github ID | 
 |---| --- | ---|
 | Catherine Leung | catherine.leung | cathyatseneca |
 
