@@ -13,6 +13,7 @@ Add entries in the following format to your program's section:
 | Jacob Crystal | jcrystal | Essnce
 | Oleksandr Zhurbenko | ozhurbenko | OZhurbenko |
 | Herman Hum | hhhum | hhhum |
+| Kwun Hei Andy Ho | akho5 | kh-andy |
 
 ### DPS937 Students
 |  Name | MySeneca Id | github ID | 
