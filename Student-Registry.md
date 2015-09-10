@@ -39,3 +39,4 @@ Add entries in the following format to your program's section:
 | Yuzhou Chen | ychen355 | yuzhouChen |
 | YongKuk Kim | ykkim6 | dragonsoup2 |
 | Glen Alexander | galexander1 | g1a1 |
+| Luong Van Chuong | lvchuong | lazyluong |
