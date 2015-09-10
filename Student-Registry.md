@@ -38,3 +38,4 @@ Add entries in the following format to your program's section:
 | Hung Chu | hchu12 | redben515 |
 | Yuzhou Chen | ychen355 | yuzhouChen |
 | YongKuk Kim | ykkim6 | dragonsoup2 |
+| Glen Alexander | galexander1 | g1a1 |
