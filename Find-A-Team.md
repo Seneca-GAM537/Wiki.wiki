@@ -8,3 +8,4 @@ Create entries in the following format:
 | Thana Annis | tannis | Bwaffles72 | Can work on any game genre | 3-5 hour per week |
 ### DPS937 Entries
 | Rocco Pietrangelo | rmpietrangelo| rpietrangelo| any game genre | minimum 4 hours per week |
+| Luong Van Chuong | lvchuong | lazyluong | any game genre | However many necessary |
