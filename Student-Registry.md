@@ -42,3 +42,4 @@ Add entries in the following format to your program's section:
 | Glen Alexander | galexander1 | g1a1 |
 | Luong Van Chuong | lvchuong | lazyluong |
 | Rocco Pietrangelo | rmpietrangelo | rpietrangelo |
+| Luc Methot | lmmethot | lmmethot |
