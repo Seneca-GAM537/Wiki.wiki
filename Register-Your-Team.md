@@ -20,5 +20,5 @@ Team Watermelon: - Platformer
 
 Team Clutch Factor: - ???
 * Luc Methot, BSD, lmmethot
-* Tarun Cherian, BSD, 
+* Tarun Cherian, BSD, emmsee
 * Shawn Ponte, BSD,
