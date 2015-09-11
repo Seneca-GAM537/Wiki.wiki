@@ -17,3 +17,8 @@ Team Watermelon: - Platformer
 * Kwun Hei Andy Ho, CPA, kh-andy
 * Jacob Crystal, CPA, Essnce
 * David Wesley Au, CPA, dwatiger
+
+Team Clutch Factor: - ???
+* Luc Methot, BSD, lmmethot
+* Tarun Cherian, BSD, 
+* Shawn Ponte, BSD,
