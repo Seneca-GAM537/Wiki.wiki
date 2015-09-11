@@ -6,5 +6,4 @@ Create entries in the following format:
 ### GAM537 Entries
 
 | Thana Annis | tannis | Bwaffles72 | Can work on any game genre | 3-5 hour per week |
-<Eric Da Costa>, <ejdacosta>, <Horfenico>, <Any>, <3-5 h/w>
 ### DPS937 Entries
