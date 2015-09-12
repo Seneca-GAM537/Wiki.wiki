@@ -44,3 +44,4 @@ Add entries in the following format to your program's section:
 | Luong Van Chuong | lvchuong | lazyluong |
 | Rocco Pietrangelo | rmpietrangelo | rpietrangelo |
 | Luc Methot | lmmethot | lmmethot |
+| Krishanthan Lingeswaran | klingeswaran | lkrishanthan |
