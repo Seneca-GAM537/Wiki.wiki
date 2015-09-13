@@ -22,3 +22,8 @@ Team Clutch Factor: - ???
 * Luc Methot, BSD, lmmethot
 * Tarun Cherian, BSD, emmsee
 * Shawn Ponte, BSD, ShawnPonte
+
+Team ??? : ???
+* Marie Karimizadeh, BSD, mariekarimizadeh
+* Taylor Cousins, BSD, tjcousins
+* contact: mekarimizadeh@myseneca.ca to join our team.
