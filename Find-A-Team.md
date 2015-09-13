@@ -11,6 +11,8 @@ Create entries in the following format:
 
 | Herman Hum | hhhum | hhhum | any game genre | 6-8 hours per week |
 
+| Matthew Grosvenor | mgrosvenor | GrosvCorp3000 | Any genre works | 5-7 hours per week |
+
 ### DPS937 Entries
 | Rocco Pietrangelo | rmpietrangelo| rpietrangelo| any game genre | minimum 4 hours per week |
 
