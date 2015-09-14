@@ -1,4 +1,4 @@
 #### Quick Links
 
-* [GAM537/DPS937 Course Site](https://scs.senecac.on.ca/~dps937)
+* [Book and Labs](https://www.gitbook.com/book/northwind87/game-development-fundamentals/details)
 * [GAM537/DPS937 Wiki](https://github.com/Seneca-GAM537/Wiki/wiki)
