@@ -1,6 +1,7 @@
 ## Summary
 
-In this first lab we will be creating a simple indoor level with UDK.
+In this first lab we will be creating a simple indoor level with UDK.  You will also populate this level with items using the content browser and select textures for your surfaces
+
 
 ## Learning Outcomes
 
@@ -8,6 +9,7 @@ In this first lab we will be creating a simple indoor level with UDK.
 * learn to work with orthographic and perspective view ports
 * create geometry with BSP brushes
 * create lighting effects
+* add assets such as materials and meshes
 * build and test a simple level
 
 ## Instructions
@@ -58,6 +60,11 @@ One way that such a level can be built is to follow the following instructions (
 * add lights:
  * right click to the place you want a light, and a context menu should pop up, choose actor-> point light.  This puts a light into your level, manipulate it into position. 
  * repeat for multiple lights so that you can see everything
+* add assets:
+ * go into the content browser to find a material for your wall. (you can limit your search for this). select it.
+ * right click on the surface you wish to apply the material to.  If you want to use the same material on other walls, you can either ctrl-click select more than one surface, or you can use one of the selection tools from the context menu.  
+ * choose to apply the texture.
+ * To modify how the material is applied, you can right click on the surface and bring up the properties.  
 * build the geometry and lights
  * there is a button in the menu at the top that has a lightbulb and a cube which should say build geometry and lighting
  * right click into level and choose play from here.
