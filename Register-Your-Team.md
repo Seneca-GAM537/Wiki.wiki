@@ -27,3 +27,8 @@ Team ??? : ???
 * Marie Karimizadeh, BSD, mariekarimizadeh
 * Taylor Cousins, BSD, tjcousins
 * contact: mekarimizadeh@myseneca.ca to join our team.
+
+Team ???: ???
+* Gaurav Patel, CPA, rav005
+* Nitish Bajaj, CPA, nsbajaj
+* contact: nsbajaj@mysenecac.ca or gkpatel2@myseneca.ca to join our team.
