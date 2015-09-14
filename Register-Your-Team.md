@@ -12,7 +12,7 @@ Team Z: Puzzle Game
 
 ### Register Your Team below:
 
-Team Watermelon: - Platformer
+Team Watermelon: - Dungeon Crawler
 * Kevin Paiva, CPA, Kpaiva
 * Kwun Hei Andy Ho, CPA, kh-andy
 * Jacob Crystal, CPA, Essnce
