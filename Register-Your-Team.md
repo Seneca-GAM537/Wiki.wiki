@@ -32,3 +32,10 @@ Team ???: ???
 * Gaurav Patel, CPA, rav005
 * Nitish Bajaj, CPA, nsbajaj
 * contact: nsbajaj@mysenecac.ca or gkpatel2@myseneca.ca to join our team.
+
+Team ??? : ???
+* Hung Chu, BSD, redben515
+* Glen Alexander, BSD, g1a1
+* Haoyu Yang , BSD, feihaozi77
+* Yong Kim , BSD , dragonsoup2
+* Yuzhou Chen, BSD, yuzhouChen
