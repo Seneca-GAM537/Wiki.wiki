@@ -31,7 +31,8 @@ Team ??? : ???
 Team ???: ???
 * Gaurav Patel, CPA, rav005
 * Nitish Bajaj, CPA, nsbajaj
-* contact: nsbajaj@mysenecac.ca or gkpatel2@myseneca.ca to join our team.
+* Eric Da Costa, CPA, Horfenico
+* Thana Annis, CPA, Bwaffles72
 
 Team ??? : ???
 * Hung Chu, BSD, redben515
