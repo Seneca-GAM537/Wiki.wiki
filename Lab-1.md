@@ -64,7 +64,8 @@ One way that such a level can be built is to follow the following instructions (
  * go into the content browser to find a material for your wall. (you can limit your search for this). select it.
  * right click on the surface you wish to apply the material to.  If you want to use the same material on other walls, you can either ctrl-click select more than one surface, or you can use one of the selection tools from the context menu.  
  * choose to apply the texture.
- * To modify how the material is applied, you can right click on the surface and bring up the properties.  
+ * To modify how the material is applied, you can right click on the surface and bring up the properties.
+ * You can apply static meshes in exactly the same manner.  Select a static mesh to make it show up in your context menu.  Right click on where you would like to put it.  Adjust it into the correct position.  
 * build the geometry and lights
  * there is a button in the menu at the top that has a lightbulb and a cube which should say build geometry and lighting
  * right click into level and choose play from here.
