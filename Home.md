@@ -10,6 +10,7 @@ If this is your first time visiting this wiki and you are a student currently in
 * [[Register Your Team]], if you have a team, please use this to tell us who is in it
 * [[Standards]], outlines coding and marking standards for the course
 * [[Project Breakdown]], breakdown of the semester-long project including milestones and mark breakdown
+* [Course Notes and Labs](https://www.gitbook.com/book/northwind87/game-development-fundamentals/details), online resource containing all course notes and labs broken down by week
 
 ###Resources
 
