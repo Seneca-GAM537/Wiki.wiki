@@ -27,6 +27,7 @@ Team ??? : ???
 * Marie Karimizadeh, BSD, mariekarimizadeh
 * Taylor Cousins, BSD, tjcousins
 * Shahan Saeed, BSD, ssaeed11
+* Matthew Tait, BSD, mrtait1
 * contact: mekarimizadeh@myseneca.ca to join our team.
 
 Team ???: ???
