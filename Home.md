@@ -12,3 +12,5 @@ If this is your first time visiting this wiki and you are a student currently in
 ###Resources
 
 * ["Sinister Rally Racing", proposal from f2013](https://github.com/cathyatseneca/gam537-dps937.w14/wiki/Sinister-Rally-Racing)
+* [GAM537 Outline](https://scs.senecac.on.ca/course/gam537)
+* [DPS937 Outline](https://scs.senecac.on.ca/course/dps937)
