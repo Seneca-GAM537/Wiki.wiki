@@ -8,8 +8,6 @@ Create entries in the following format:
 | name | seneca id | github id | project type | target effort |
 |---|---|---|---|---|
 | Thana Annis | tannis | Bwaffles72 | Can work on any game genre | 3-5 hour per week |
-| Kelan Li | bli64 | Nelain | prefer turn-based or hack-slash | 5-10 hour per week |
-| Matthew Grosvenor | mgrosvenor | GrosvCorp3000 | Any genre works | 5-7 hours per week |
 
 
 ### DPS937 Entries
