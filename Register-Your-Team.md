@@ -52,7 +52,7 @@ Team ??? : ???
 * Krishanthan Lingeswaran, BSD, o0kris0o
 * Rocco  BSD, rpietrangelo
 * shayan vaghei, BSD, ???
-* Luong Van Chuong, BSD, ???
+* Luong Van Chuong, BSD, lazyluong
 
 Team Great Gnomes: MOBAs
 * Francis Chau, CPA, franman
