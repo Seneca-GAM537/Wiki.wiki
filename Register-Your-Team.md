@@ -52,3 +52,9 @@ Team ??? : ???
 * Rocco  BSD, ???
 * shayan vaghei, BSD, ???
 * Luong Van Chuong, BSD, ???
+
+Team Great Gnomes: MOBAs
+* Francis Chau, CPA, franman
+* Oleksandr Zhurbenko, CPA, OZhurbenko
+* Maxim Khlobystov, CPA, gthacoder
+* Justin Arroyal, CPA, Violle
