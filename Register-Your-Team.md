@@ -43,6 +43,6 @@ Team ??? : ???
 * Yuzhou Chen, BSD, yuzhouChen
 
 Team ??? : ???
-* Kelan Li, CPA, Nelain
+* Kelan Bo Li, CPA, Nelain
 * Matthew Grosvenor, CPA, GrosvCorp3000
 * Herman Hum, CPA, hhhum
