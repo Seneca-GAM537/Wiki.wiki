@@ -18,7 +18,7 @@ Team Watermelon: - Dungeon Crawler
 * Jacob Crystal, CPA, Essnce
 * David Wesley Au, CPA, dwatiger
 
-Team Clutch Factor: - ???
+Team Clutch Factor: - Dungeon Crawler
 * Luc Methot, BSD, lmmethot
 * Tarun Cherian, BSD, emmsee
 * Shawn Ponte, BSD, ShawnPonte
