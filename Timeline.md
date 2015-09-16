@@ -1,3 +1,6 @@
+### GAM537/DPS937 Fall 2015 Course Schedule
+**Hasan Kamal-Al-Deen, Catherine Leung**
+
 | Week | Date       | Lecture | Reading | Lab | Assessment |
 | :--: | :---       | :------ | :-----: | :-: | :--------- |
 | 1 | Sept 7-11     | Intro to Unreal Editor, Maps, and BSP | 1 | 1 | |
