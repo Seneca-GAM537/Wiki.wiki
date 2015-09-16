@@ -30,7 +30,7 @@ Team ???? (legit team name. "4 ?") : ???
 * Shahan Saeed, BSD, ssaeed11
 * Matthew Tait, BSD, mrtait1
 
-Team ???: ???
+Team Diablo: Dungeon Crawler
 * Gaurav Patel, CPA, rav005
 * Nitish Bajaj, CPA, nsbajaj
 * Eric Da Costa, CPA, Horfenico
