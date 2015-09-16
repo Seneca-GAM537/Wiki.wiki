@@ -4,6 +4,7 @@ The checkpoints serve to ensure that you are keeping up and are on the right tra
 
 ##Summary
 The project is worth a grand total of **[70%]** of your overall mark. It is broken down as follows:
+
 | Project Item | Percentage of Project Grade | Due date |
 |---|---|---|
 |Proposal | 15% | Friday of week 3 |
