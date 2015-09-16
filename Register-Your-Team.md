@@ -23,12 +23,11 @@ Team Clutch Factor: - ???
 * Tarun Cherian, BSD, emmsee
 * Shawn Ponte, BSD, ShawnPonte
 
-Team ??? : ???
+Team ???? (legit team name. "4 ?") : ???
 * Marie Karimizadeh, BSD, mariekarimizadeh
 * Taylor Cousins, BSD, tjcousins
 * Shahan Saeed, BSD, ssaeed11
 * Matthew Tait, BSD, mrtait1
-* contact: mekarimizadeh@myseneca.ca to join our team.
 
 Team ???: ???
 * Gaurav Patel, CPA, rav005
