@@ -11,6 +11,7 @@ If this is your first time visiting this wiki and you are a student currently in
 * [[Standards]], outlines coding and marking standards for the course
 * [[Project Breakdown]], breakdown of the semester-long project including milestones and mark breakdown
 * [Course Notes and Labs](https://www.gitbook.com/book/northwind87/game-development-fundamentals/details), online resource containing all course notes and labs broken down by week
+* [[Timeline]], timeline of course topics broken down by week
 
 ###Resources
 
