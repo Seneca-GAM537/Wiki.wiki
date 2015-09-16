@@ -7,7 +7,7 @@ The project is worth a grand total of **[70%]** of your overall mark. It is brok
 
 | Project Item | Percentage of Project Grade | Due date |
 |---|---|---|
-|![](Proposal) | 15% | Friday of week 3 |
+|![Proposal]() | 15% | Friday of week 3 |
 |Check-in 1: Finalized Proposals | 5% | Friday of week 4|
 |Decorated Maps | 20% | Friday of week 7|
 |Check-in 2: Camera and UI Completed | 10% | week 8| 
