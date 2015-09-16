@@ -4,12 +4,16 @@ The checkpoints serve to ensure that you are keeping up and are on the right tra
 
 ##Summary
 The project is worth a grand total of **[70%]** of your overall mark. It is broken down as follows:
+| Project Item | Percentage of Project Grade | Due date |
+|---|---|---|
+|Proposal | 15% | Friday of week 3 |
+|Check-in 1: Finalized Proposals | 5% | Friday of week 4|
+|Decorated Maps | 20% | Friday of week 7|
+|Check-in 2: Camera and UI Completed | 10% | week 8| 
+|Check-in 3: Weapons | 10% | week 10 |
+|Presentation | 20% | week 13 (no alternate dates, must be in week 13)|
+|Final Project submission | 20% | Wednesday of week 13 | 
 
-* **[10%]** Proposal (Due: Friday of Week 4 @ 11:59pm)
-* **[10%]** Decorated Map (Due: Friday of Week 9 @ 11:59pm)
-    * Alpha plan is also due this week but is not worth any marks
-* **[20%]** Alpha Presentation (Due: Group Meetings Week 9)
-* **[30%]** Final Presentation (Due: Lab day Week 13)
 
 ##Deliverable: Proposal (Due: Friday of Week 4 @ 11:59pm)
 You will be responsible for organizing yourself into groups of **3-4 students** and preparing a **3-5 page proposal** for your project by **week 3/4**. You will meet with your instructors to discuss your proposal **draft** on **week 3**; you will then submit an updated proposal in **week 4**. The proposal should be broken down into sections. The following describes the requirements and grade each section contributes (**NOTE:** very few types of games may **not** have a map. Those will be handled on a case by case basis):
