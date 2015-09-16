@@ -22,6 +22,7 @@ Team Clutch Factor: - ???
 * Luc Methot, BSD, lmmethot
 * Tarun Cherian, BSD, emmsee
 * Shawn Ponte, BSD, ShawnPonte
+* Vasil Rimar, BSD, vasilrimar
 
 Team ???? (legit team name. "4 ?") : ???
 * Marie Karimizadeh, BSD, mariekarimizadeh
