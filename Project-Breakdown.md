@@ -16,10 +16,10 @@ The project is worth a grand total of **[70%]** of your overall mark. It is brok
 |Final Project submission | 20% | Wednesday of week 13 | 
 
 
-##Deliverable: Proposal (Due: Friday of Week 4 @ 11:59pm)
-You will be responsible for organizing yourself into groups of **3-4 students** and preparing a **3-5 page proposal** for your project by **week 3/4**. You will meet with your instructors to discuss your proposal **draft** on **week 3**; you will then submit an updated proposal in **week 4**. The proposal should be broken down into sections. The following describes the requirements and grade each section contributes (**NOTE:** very few types of games may **not** have a map. Those will be handled on a case by case basis):
+##Deliverable: Proposal (Due: Friday of Week 3 @ 11:59pm)
+You will be responsible for organizing yourself into groups of **3-4 students** and preparing a **3-5 page proposal** for your project by end of **week 3**. You will meet with your instructors to discuss your proposal **draft** on **week 3**; you will then submit an updated proposal in **week 4**. 
 
-**IMPORTANT:** Since the UDK is based on UT3 and UT3 is a first-person shooter, you are **NOT ALLOWED** to create a first-person shooter game!
+The proposal must broken down into sections. The following describes the requirements and grade each section contributes 
 
 * **[60%]** A description of your game type and all of its elements, broken down logically with an overall description of the game and a description of each of its major elements including (but not limited to):
     * Game type description
