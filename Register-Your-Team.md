@@ -24,31 +24,31 @@ Team Clutch Factor: - Dungeon Crawler
 * Shawn Ponte, BSD, ShawnPonte
 * Vasil Rimar, BSD, vasilrimar
 
-Team ???? (legit team name. "4 ?") : ???
-* Marie Karimizadeh, BSD, mariekarimizadeh
-* Taylor Cousins, BSD, tjcousins
-* Shahan Saeed, BSD, ssaeed11
-* Matthew Tait, BSD, mrtait1
-
 Team Diablo: Dungeon Crawler
 * Gaurav Patel, CPA, rav005
 * Nitish Bajaj, CPA, nsbajaj
 * Eric Da Costa, CPA, Horfenico
 * Thana Annis, CPA, Bwaffles72
 
-Team ??? : ???
+Team 4 (legit team name. "4 ?") : ???
+* Marie Karimizadeh, BSD, mariekarimizadeh
+* Taylor Cousins, BSD, tjcousins
+* Shahan Saeed, BSD, ssaeed11
+* Matthew Tait, BSD, mrtait1
+
+Team 5 : ???
 * Hung Chu, BSD, redben515
 * Glen Alexander, BSD, g1a1
 * Haoyu Yang , BSD, feihaozi77
 * Yong Kim , BSD , dragonsoup2
 * Yuzhou Chen, BSD, yuzhouChen
 
-Team ??? : Dungeon Crawler
+Team 6 : Dungeon Crawler
 * Kelan Bo Li, CPA, Nelain
 * Matthew Grosvenor, CPA, GrosvCorp3000
 * Herman Hum, CPA, hhhum
 
-Team ??? : ???
+Team 7 : ???
 * Krishanthan Lingeswaran, BSD, o0kris0o
 * Rocco  BSD, rpietrangelo
 * shayan vaghei, BSD, ???
