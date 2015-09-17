@@ -16,7 +16,6 @@ Add entries in the following format to your program's section:
 | Herman Hum | hhhum | hhhum |
 | Nitish Bajaj | nsbajaj | nsbajaj |
 | Thana Annis | tannis | Bwaffles72 |
-| ErQuan Bi | ebi | brrq |
 | Kelan Bo Li | bli64 | Nelain |
 | Gaurav Patel | gkpatel2 | rav005 |
 | Jaemin Yeo | jyeo | jaemyeo |
