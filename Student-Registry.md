@@ -19,7 +19,6 @@ Add entries in the following format to your program's section:
 | ErQuan Bi | ebi | brrq |
 | Kelan Bo Li | bli64 | Nelain |
 | Gaurav Patel | gkpatel2 | rav005 |
-| Andy Cooc | acooc | acooc |
 | Jaemin Yeo | jyeo | jaemyeo |
 | Matthew Grosvenor| mgrosvenor | GrosvCorp3000 |
 | Eric Da Costa | ejdacosta | Horfenico |
