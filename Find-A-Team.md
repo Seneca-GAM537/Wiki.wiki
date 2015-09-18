@@ -14,5 +14,4 @@ Create entries in the following format:
 | name | seneca id | github id | project type | target effort |
 |---|---|---|---|---|
 | Rocco Pietrangelo | rmpietrangelo| rpietrangelo| any game genre | minimum 4 hours per week |
-| Luong Van Chuong | lvchuong | lazyluong | any game genre | However many necessary (4+) |
 | Krishanthan Lingeswaran | klingeswaran | lkrishanthan | any game genre | As Needed (3+) |
