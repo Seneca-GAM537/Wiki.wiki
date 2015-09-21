@@ -1,5 +1,15 @@
 The group project that you will be collaborating on will be organized into a set of deliverables and checkpoints. This page will break down the checkpoints that you will pass through and the deliverables that you are responsible for.
 
+For  teams with one or more students registered in DPS937, you can choose one of the following game types to implement for
+* third person dungeon crawler with melee attacks (ex. Diablo)
+* turn based strategy (ex.  X-Com)
+
+For teams without any students registered in DPS 937, you can choose one of the following game types
+
+* third person dungeon crawler - no melee required (ex Diablo)
+* turn based strategy (ex. X-Com)
+* moba (ex. league of legends)
+
 The checkpoints serve to ensure that you are keeping up and are on the right track. The deliverables are incremental updates that you will need to hand in for grading and will contribute towards your overall mark in the course.
 
 ##Summary
