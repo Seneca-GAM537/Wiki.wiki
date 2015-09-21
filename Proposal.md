@@ -12,6 +12,7 @@ A description of your game type and all of its elements, broken down logically w
   * Behaviour
   * Controls
 * Enemy descriptions/player opposition
+* UI diagram
 * Images/diagrams that support your game concept including related games, related concepts, sketches, diagrams, etc...
 
 ## Map Diagram (20%)
