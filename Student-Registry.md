@@ -28,7 +28,7 @@ Add entries in the following format to your program's section:
 |  Name | MySeneca Id | github ID | 
 |---| --- | ---|
 | Catherine Leung | catherine.leung | cathyatseneca |
-| Shahan Saeed | ssaeed11 | shahansaeed |
+| Shahan Saeed | ssaeed11 | ssaeed11 |
 | Marie Karimizadeh | mekarimizadeh | mariekarimizadeh |
 | Shayan Vaghei | svaghei | shayanvaghei |
 | Matthew Tait | mrtait1 | mrtait1 |
