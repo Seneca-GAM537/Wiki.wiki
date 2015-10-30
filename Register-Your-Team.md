@@ -59,3 +59,6 @@ Team Great Gnomes: MOBAs
 * Oleksandr Zhurbenko, CPA, OZhurbenko
 * Maxim Khlobystov, CPA, gthacoder
 * Justin Arroyal, CPA, Violle
+
+Team 8 : teamName
+* erquan Bi, CPA, bbrq
