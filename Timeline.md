@@ -9,12 +9,12 @@
 | 4 | Introduction to Scripting, Player, Characters | 4 | 4 | Proposal fixes check in|
 | 5 | HUD, Math 1 | 5 | 5 | |
 | 6 | Camera **(Monday is lost, thanksgiving)** | 6 | 6 | |
-| 7 | Basic Weapons, Inventory, Basic Projectiles | 7 | 7 | Decorated map due |
+| 7 | **Catch Up** | | | Decorated map due |
 | **Break**         | **Oct 26-30** | **Break** | **Break** | **Break** | **Break** |
-| 8 | Advanced Canvas, Basic Picking | 8 | 8 | Camera & HUD check in |
-| 9 | AI | 9 | 9 | |
-| 10 | Advanced Weapons, WeaponFire,<br/>Instant Fire, Advanced Projectiles, Math 2 | 10 | 10 | Weapons check in |
-| 11 | Particle Emitters | 11 | 11 | |
-| 12 | Work Day, Review, Student Help | | |
+| 8 | Advanced Canvas, Basic Picking | 7 | 7 | Camera & HUD check in |
+| 9 | Basic Weapons, Inventory, Basic Projectiles | 8 | 8 |  |
+| 10 | AI | 9 | 9 | |
+| 11 | Advanced Weapons, WeaponFire,<br/>Instant Fire, Advanced Projectiles, Math 2 | 10 | 10 | Weapons check in |
+| 12 | Work Day (Particle Emitter tutorial, if requested), Review, Student Help | | |
 | 13 | **Presentations** |  |  | Final presentation |
 | **Exams**         | **Exams** | **Exams** | **Exams** | **Exams** |
