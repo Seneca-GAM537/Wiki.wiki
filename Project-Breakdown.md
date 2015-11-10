@@ -23,7 +23,7 @@ The project is worth a grand total of **[70%]** of your overall mark. It is brok
 |[[Check-in 2: Camera and UI]] | 10% | 
 |[[Check-in 3: Weapons]] | 10%  |
 |[[Presentation]] | 20% |
-|[[Final Project submission]] | 15% | 
+|[[Final Project Submission]] | 15% | 
 
 
 
