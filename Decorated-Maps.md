@@ -1,3 +1,6 @@
+Rubric
+------
+
 | Component | Description | Mark |
 |---|---|---|
 | BSP | The shell of the map should be complete and should not allow the player to fall out of the world. The world should be easily traversible by the player in well under 5 minutes discounting combat time. | 50% |
