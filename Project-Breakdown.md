@@ -15,8 +15,8 @@ The checkpoints serve to ensure that you are keeping up and are on the right tra
 ##Summary
 The project is worth a grand total of **[70%]** of your overall mark. It is broken down as follows:
 
-| Project Item | Percentage of Project Grade | Due date |
-|---|---|---|
+| Project Item | Percentage of Project Grade |
+|---|:-:|
 |[[Proposal]] | 15% |
 |[[Check-in 1: Finalized Proposals]] | 10% |
 |[[Decorated Maps]] | 20% |
