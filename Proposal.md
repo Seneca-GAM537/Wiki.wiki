@@ -28,3 +28,14 @@ A table of the tasks required to accomplish the project, each assigned to a sing
 * Number of human hours estimated (number of hours it would take 1 person to accomplish task)
 
 The last 10% of the grade for the proposal is the overall polish of your proposal.  Spelling, grammar, organization etc. 
+
+#Rubric
+
+For component descriptions, see above.
+
+| Component | Mark |
+| :-------: | :--: |
+|Game Description | 55% |
+| Map Diagram | 20% |
+| Work Plan | 15% |
+| Overall | 10% |
