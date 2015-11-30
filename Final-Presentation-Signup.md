@@ -8,7 +8,7 @@ Coming later in the semester
 * 
 
 # Wednesday
-* 
+* Team Great Gnomes (Maxim, Francis, Oleksandr, Justin)
 * 
 * 
 * 
